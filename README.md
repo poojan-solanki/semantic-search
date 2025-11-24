@@ -23,28 +23,6 @@ This tool indexes PDF documents into vector embeddings and allows fast, semantic
 
 ---
 
-## 📦 Project Structure
-
-```
-.
-├── abstract_class/
-│   ├── embedding_model.py
-│   └── vector_database.py
-├── embeddings/
-│   ├── gemma_embedder.py
-│   └── llamacpp_gemma_embedder.py
-├── vector_database/
-│   ├── chroma_vectordb.py
-│   └── weaviate_vectordb.py
-├── processing/
-│   └── document_processing.py
-├── search/
-│   └── semantic_search.py
-└── main.py  ← (Your entry point)
-```
-
----
-
 ## 🛠 Installation
 
 ### 1. Clone the repository:
