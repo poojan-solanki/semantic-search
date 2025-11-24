@@ -92,3 +92,16 @@ class DocumentProcessor:
         
         logger.info(f"Total documents processed: {len(documents)}")
         return documents
+    
+
+
+
+
+
+
+
+
+
+
+
+    
